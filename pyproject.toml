@@ -1,0 +1,12 @@
+[project]
+name = "file-search-assistant"
+version = "0.1"
+description = "A powerful file search tool that allows you to search for content within various file types including Python files, text files, and more."
+readme = "README.md"
+requires-python = ">=3.13.3"
+dependencies = [
+    "aiofiles>=24.1.0",
+    "chardet>=5.2.0",
+    "pyinstaller>=6.15.0",
+    "pyqt6>=6.9.1",
+]
